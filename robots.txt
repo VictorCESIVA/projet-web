@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cesi-stages/public/assets/uploads/
+Sitemap: http://localhost/cesi-stages/sitemap.xml
